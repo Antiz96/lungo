@@ -1,4 +1,4 @@
-lungo(1) ["Lungo 1.0.10" ["Lungo Manual"]]
+lungo(1) ["Lungo 1.0.11" ["Lungo Manual"]]
 
 # NAME
 
