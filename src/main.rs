@@ -5,38 +5,14 @@ use log::error;
 use std::process;
 use tokio::runtime;
 
-mod help;
+mod args;
 mod inhibit;
 mod lockfile;
 mod tray;
-mod version;
-
-// Arguments definition
-#[derive(Parser)]
-#[command(disable_help_flag = true, disable_version_flag = true)]
-struct Args {
-    #[arg(short = 'h', long)]
-    help: bool,
-
-    #[arg(short = 'V', long)]
-    version: bool,
-}
 
 fn main() {
     // Parse arguments
-    let args = Args::parse();
-
-    // Show help message if the -h / --help arg is passed
-    if args.help {
-        help::show_help();
-        return;
-    }
-
-    // Show name and version if the -V / --version arg is passed
-    if args.version {
-        version::show_version();
-        return;
-    }
+    args::Args::parse();
 
     // Initialize logger
     env_logger::init();
