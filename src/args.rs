@@ -140,9 +140,9 @@ pub fn print_manual() -> anyhow::Result<()> {
         "Please report bugs at <https://github.com/Antiz96/lungo/issues>",
     )]);
     roff.to_writer(&mut stdout)
-        .context("Failed to render man page bug section")?;
+        .context("Failed to render man page bugs section")?;
 
-    // Author section
+    // Authors section
     man.render_authors_section(&mut stdout)
         .context("Failed to render man page authors section")?;
 
