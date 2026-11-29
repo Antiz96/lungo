@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.0.12](https://github.com/Antiz96/lungo/releases/tag/v1.0.12) - 2026-11-29
+
+### Miscellaneous
+
+- *(cli)* General refactoring ([#73](https://github.com/Antiz96/lungo/pull/73)) - ([e8247be](https://github.com/Antiz96/lungo/commit/e8247be7fad07388e2a4fc4adc1141b6c8a72646)) by @Antiz96
+
 ## [v1.0.11](https://github.com/Antiz96/lungo/releases/tag/v1.0.11) - 2026-11-28
 
 ### Miscellaneous
