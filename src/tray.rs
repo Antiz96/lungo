@@ -61,7 +61,7 @@ impl ksni::Tray for LungoTray {
     }
 
     // Toggle checkable menu entry on click (triggers inhibitor lock and changes icon accordingly)
-    fn activate(&mut self, _x: i32, _y: i32) {
+    fn activate(&mut self, _x: i32, _y: i32, _xdg_token: Option<String>) {
         self.toggle();
     }
 
@@ -73,14 +73,14 @@ impl ksni::Tray for LungoTray {
             CheckmarkItem {
                 label: "Enabled".into(),
                 checked: self.inhibit_fd.is_some(),
-                activate: Box::new(|this: &mut Self| this.toggle()),
+                activate: Box::new(|this: &mut Self, _xdg_token| this.toggle()),
                 ..Default::default()
             }
             .into(),
             // Exit button
             StandardItem {
                 label: "Exit".into(),
-                activate: Box::new(|_| {
+                activate: Box::new(|_, _xdg_token| {
                     info!("Exited on user request");
                     process::exit(0);
                 }),

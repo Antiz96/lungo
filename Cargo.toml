@@ -16,7 +16,7 @@ env_logger = "0.11.11"
 fs2 = "0.4.3"
 ksni = "0.4.0"
 log = "0.4.33"
-tokio = "1.53.1"
+tokio = { version = "1.53.1", features = ["rt-multi-thread"] }
 zbus = "6.0.0"
 
 [dev-dependencies]
