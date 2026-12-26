@@ -2,6 +2,32 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.0.13](https://github.com/Antiz96/lungo/releases/tag/v1.0.13) - 2026-12-26
+
+### Fixes
+
+- *(label)* Dynamically update menu label depending on the current state ([#88](https://github.com/Antiz96/lungo/pull/88)) - ([8ee9783](https://github.com/Antiz96/lungo/commit/8ee978392f195d319420640cae65d94ad505faee)) by @Antiz96
+
+### Styling
+
+- *(args)* Remove extra space ([#74](https://github.com/Antiz96/lungo/pull/74)) - ([1894941](https://github.com/Antiz96/lungo/commit/1894941c679205e4631c8c031934fda8791334a3)) by @Antiz96
+- Typo fixes ([#75](https://github.com/Antiz96/lungo/pull/75)) - ([6a44231](https://github.com/Antiz96/lungo/commit/6a44231c7a85c415d226c0d298650816a74562fe)) by @Antiz96
+
+### Miscellaneous
+
+- *(deps)* Update Rust crate zbus to 6.9.0 ([#87](https://github.com/Antiz96/lungo/pull/87)) - ([d3512f6](https://github.com/Antiz96/lungo/commit/d3512f6298090095fe7d77afe0329842f0fcda01)) by @renovate[bot]
+- *(deps)* Update Rust crate ksni to 0.4.0 ([#86](https://github.com/Antiz96/lungo/pull/86)) - ([b7b2828](https://github.com/Antiz96/lungo/commit/b7b2828644528c547467d657e108b1005d8d7c3d)) by @renovate[bot]
+- *(deps)* Update Rust crate tokio to 1.55.0 ([#85](https://github.com/Antiz96/lungo/pull/85)) - ([13210fc](https://github.com/Antiz96/lungo/commit/13210fc10a8eb154036f2228b78fded1ba618301)) by @renovate[bot]
+- *(deps)* Update Rust crate zbus to 6.8.0 ([#84](https://github.com/Antiz96/lungo/pull/84)) - ([4cb1346](https://github.com/Antiz96/lungo/commit/4cb1346b09c4503bd0cc746c5f9d09a7ccb1680f)) by @renovate[bot]
+- *(deps)* Update Rust crate zbus to 6.7.0 ([#83](https://github.com/Antiz96/lungo/pull/83)) - ([58c1a80](https://github.com/Antiz96/lungo/commit/58c1a80b7f2e5660916ac5357b6d1dcb44e2f7ec)) by @renovate[bot]
+- *(deps)* Lock file maintenance ([#82](https://github.com/Antiz96/lungo/pull/82)) - ([033838e](https://github.com/Antiz96/lungo/commit/033838e9fd16ba3e8b3b7fd43f9aaf1b2f912e9e)) by @renovate[bot]
+- *(deps)* Update Rust crate tokio to 1.54.2 ([#81](https://github.com/Antiz96/lungo/pull/81)) - ([74d1204](https://github.com/Antiz96/lungo/commit/74d1204857923f499274695ddafbef46511bf771)) by @renovate[bot]
+- *(deps)* Update Rust crate ksni to 0.3.9 ([#80](https://github.com/Antiz96/lungo/pull/80)) - ([6c9ef77](https://github.com/Antiz96/lungo/commit/6c9ef77868523bc477d230133b9052c9a3182ffa)) by @renovate[bot]
+- *(deps)* Update Rust crate env_logger to 0.11.13 ([#79](https://github.com/Antiz96/lungo/pull/79)) - ([275e671](https://github.com/Antiz96/lungo/commit/275e671e90232a2274087483e90887f1e5f068c1)) by @renovate[bot]
+- *(deps)* Lock file maintenance ([#78](https://github.com/Antiz96/lungo/pull/78)) - ([0d0de38](https://github.com/Antiz96/lungo/commit/0d0de38a0629dfc441a367b045fff751369d0c22)) by @renovate[bot]
+- *(deps)* Update Rust crate zbus to 6.6.0 ([#77](https://github.com/Antiz96/lungo/pull/77)) - ([29edcf6](https://github.com/Antiz96/lungo/commit/29edcf61a33e7d4907a2c7a51f899a7329299034)) by @renovate[bot]
+- *(deps)* Lock file maintenance ([#76](https://github.com/Antiz96/lungo/pull/76)) - ([a28afe0](https://github.com/Antiz96/lungo/commit/a28afe06297747d99a59a609846031c96afccbff)) by @renovate[bot]
+
 ## [v1.0.12](https://github.com/Antiz96/lungo/releases/tag/v1.0.12) - 2026-11-29
 
 ### Miscellaneous
