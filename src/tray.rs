@@ -71,7 +71,11 @@ impl ksni::Tray for LungoTray {
             // Checkable menu entry, reporting the current state and allowing to toggle the creation
             // or release of the inhibit file descriptor lock
             CheckmarkItem {
-                label: "Enabled".into(),
+                label: if self.inhibit_fd.is_some() {
+                    "Enabled".into()
+                } else {
+                    "Disabled".into()
+                },
                 checked: self.inhibit_fd.is_some(),
                 activate: Box::new(|this: &mut Self, _xdg_token| this.toggle()),
                 ..Default::default()

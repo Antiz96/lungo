@@ -25,7 +25,7 @@ The systray icon (first one on the left) automatically changes to reflect the cu
 
 The state can also be consulted and toggled from the systray applet menu:
 
-![off_menu](https://github.com/user-attachments/assets/78ffb606-5d17-489b-9caf-842f51ea2b8a)
+![off_menu](https://github.com/user-attachments/assets/94877a95-2c01-4b99-b8aa-ce8e1872c5c2)
 
 ![on_menu](https://github.com/user-attachments/assets/75544690-6f05-46d6-84f9-3f99a73e72c1)
 
